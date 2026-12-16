@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page settings and stylesheet link. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WellCare Medical Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Store header with search and cart controls. -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="WellCare home">
+        <span class="brand-mark">+</span>
+        <span>
+          <strong>WellCare</strong>
+          <small>Medical Store</small>
+        </span>
+      </a>
+
+      <label class="search-box" for="searchInput">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search medicines or products">
+      </label>
+
+      <button id="cartButton" class="cart-button" type="button" aria-label="Open shopping cart">
+        <span aria-hidden="true">🛒</span>
+        <span>Cart</span>
+        <strong id="cartCount">0</strong>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main storefront content. -->
+  <main>
+    <!-- Delivery information banner. -->
+    <section class="service-strip" aria-label="Store benefits">
+      <p><strong>Free delivery</strong> on orders over ₹499</p>
+      <p><strong>Genuine products</strong> from trusted brands</p>
+      <p><strong>Easy returns</strong> within 7 days</p>
+    </section>
+
+    <!-- Featured medical store banner. -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Everyday healthcare</p>
+        <h1>Care for your family, delivered.</h1>
+        <p>Essential medicines, wellness products, and daily health supplies at one place.</p>
+        <a class="primary-button" href="#products">Shop Products</a>
+      </div>
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=85"
+        alt="Medicines and healthcare supplies"
+      >
+    </section>
+
+    <!-- Category filters for the product list. -->
+    <section id="products" class="catalog">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Shop by need</p>
+          <h2>Healthcare Essentials</h2>
+        </div>
+        <p id="resultCount" class="result-count">8 products</p>
+      </div>
+
+      <div class="category-list" role="group" aria-label="Filter products">
+        <button class="category active" type="button" data-category="All">All</button>
+        <button class="category" type="button" data-category="Medicines">Medicines</button>
+        <button class="category" type="button" data-category="Personal Care">Personal Care</button>
+        <button class="category" type="button" data-category="Devices">Devices</button>
+        <button class="category" type="button" data-category="Nutrition">Nutrition</button>
+      </div>
+
+      <!-- Product cards are created by JavaScript. -->
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <!-- Shopping cart drawer. -->
+  <div id="cartOverlay" class="cart-overlay" hidden></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart" class="icon-button" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+      <button id="checkoutButton" class="checkout-button" type="button">Continue to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Short confirmation shown after cart actions. -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
