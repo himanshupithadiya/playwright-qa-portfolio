@@ -16,3 +16,23 @@ Welcome to my QA portfolio repository! This project demonstrates end-to-end UI a
 1. Install dependencies:
    ```bash
    npm install
+   ```
+
+2. Run all tests:
+   ```bash
+   npx playwright test
+   ```
+
+3. Run a specific test in headed mode (browser visible):
+   ```bash
+   npx playwright test saucedemo-login-cart.spec.js --headed
+   ```
+
+4. View the HTML test report:
+   ```bash
+   npx playwright show-report
+   ```
+
+## Author
+**Himanshu Pithadiya**  
+QA Engineer | Manual Testing, Playwright Automation & Postman API Testing
